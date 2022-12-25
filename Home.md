@@ -1,7 +1,6 @@
 # CVSITE
 
 ## Goals of the project
-
 - Make a modern and online CV template based on w3schools CSS standards
 - Make it customizable and versioned basing on the target of employment
 - Make it a PWA so it could be downloadable also on IOS/Android devices or as a desktop browser APP
@@ -13,10 +12,12 @@ Everyone deserves a job and a paycheck ;) and a well-formatted, modern and custo
 ON the sode of what i do for a living, you could see in the page itself, as a personal human being i'm a humble programmer, not so skilled on HTML/CSS/JS but a very enthusiast of clud technologies and self-deploying coding solutions as GitHub pages, and i would try to use it to do something good, like giving everyone a chance to pass a job interview.
 
 ## Coding guidelines
-- It's all designed to keep it forkable and published on GitHub pages, so we should keep it that way.
+- It's all designed to keep it forkable, edited on GitHub Codespaces published on GitHub pages, so we should keep it that way.
 - Keep the W3schools CSS as standard
 - No frameworks, just HTML/JS/CSS stuff
 - Simple and well-organized code
+- Use VSCode "Live server" extension to try the pages (ALT+L,ALT+O to try the page)
+- Recommended to use "GitLens" to see the commit details
 
 ## Community gudelines
 - Feel free to fork anytime you want
