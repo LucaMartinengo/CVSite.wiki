@@ -1,8 +1,7 @@
 # CVSITE
 
-## Introduction
+## Goals of the project
 
-Goals:
 - Make a modern and online CV template based on w3schools CSS standards
 - Make it customizable and versioned basing on the target of employment
 - Make it a PWA so it could be downloadable also on IOS/Android devices or as a desktop browser APP
