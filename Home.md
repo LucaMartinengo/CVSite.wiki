@@ -1,7 +1,13 @@
 # CVSITE
 
 ## Introduction
-As said in the homepage, the purpose of the project is to try to make a customizable CV template for all.
+
+Goals:
+- Make a modern and online CV template based on w3schools CSS standards
+- Make it customizable and versioned basing on the target of employment
+- Make it a PWA so it could be downloadable also on IOS/Android devices or as a desktop browser APP
+
+Resuming, the purpose of the project is to try to make a customizable CV template for all.
 Everyone deserves a job and a paycheck ;) and a well-formatted, modern and customizable CV it's one of the most powerful tools you could use to get one.
 
 ## Who is Luca Martinengo?
