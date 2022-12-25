@@ -22,3 +22,8 @@ ON the sode of what i do for a living, you could see in the page itself, as a pe
 - Feel free to fork anytime you want
 - Remember to customize the format and content of your CV as serves your purposes
 - I will continue to process the issues in order of bug/enhancement and priority, if you find any solution to the issues i submitted, feel free to reach out and let me know ;)
+
+## Demo
+
+As it is a GitHub pages centered project you could always test the last release here:
+https://lucamartinengo.github.io/CVSite/
