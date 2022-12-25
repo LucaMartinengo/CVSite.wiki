@@ -1,0 +1,19 @@
+# CVSITE
+
+## Introduction
+As said in the homepage, the purpose of the project is to try to make a customizable CV template for all.
+Everyone deserves a job and a paycheck ;) and a well-formatted, modern and customizable CV it's one of the most powerful tools you could use to get one.
+
+## Who is Luca Martinengo?
+ON the sode of what i do for a living, you could see in the page itself, as a personal human being i'm a humble programmer, not so skilled on HTML/CSS/JS but a very enthusiast of clud technologies and self-deploying coding solutions as GitHub pages, and i would try to use it to do something good, like giving everyone a chance to pass a job interview.
+
+## Coding guidelines
+- It's all designed to keep it forkable and published on GitHub pages, so we should keep it that way.
+- Keep the W3schools CSS as standard
+- No frameworks, just HTML/JS/CSS stuff
+- Simple and well-organized code
+
+## Community gudelines
+- Feel free to fork anytime you want
+- Remember to customize the format and content of your CV as serves your purposes
+- I will continue to process the issues in order of bug/enhancement and priority, if you find any solution to the issues i submitted, feel free to reach out and let me know ;)
