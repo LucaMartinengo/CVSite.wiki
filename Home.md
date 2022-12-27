@@ -28,3 +28,7 @@ ON the sode of what i do for a living, you could see in the page itself, as a pe
 
 As it is a GitHub pages centered project you could always test the last release here:
 https://lucamartinengo.github.io/CVSite/
+
+## References
+To build this page i used code snippets from:
+- https://github.com/codepo8/github-page-pwa
