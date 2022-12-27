@@ -30,5 +30,7 @@ As it is a GitHub pages centered project you could always test the last release 
 https://lucamartinengo.github.io/CVSite/
 
 ## References
-To build this page i used code snippets from:
-- https://github.com/codepo8/github-page-pwa
+To build this page i used:
+- Previous GitHub model for PWA: (https://github.com/codepo8/github-page-pwa)
+- FontAwesome Icons (https://fontawesome.com/icons)
+- CV Template from (w3schools https://www.w3schools.com/)
