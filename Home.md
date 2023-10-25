@@ -9,7 +9,8 @@ Resuming, the purpose of the project is to try to make a customizable CV templat
 Everyone deserves a job and a paycheck ;) and a well-formatted, modern and customizable CV it's one of the most powerful tools you could use to get one.
 
 ## Who is Luca Martinengo?
-ON the sode of what i do for a living, you could see in the page itself, as a personal human being i'm a humble programmer, not so skilled on HTML/CSS/JS but a very enthusiast of clud technologies and self-deploying coding solutions as GitHub pages, and i would try to use it to do something good, like giving everyone a chance to pass a job interview.
+ON the sode of what i do for a living, you could see in the page itself. 
+On personal side, i'm a programmer, not so skilled on HTML/CSS/JS but a very enthusiast of cloud technologies and self-deploying coding solutions as GitHub pages, and i would try to use it to do something good, like giving everyone a chance to pass a job interview.
 
 ## Coding guidelines
 - It's all designed to keep it forkable, edited on GitHub Codespaces published on GitHub pages, so we should keep it that way.
