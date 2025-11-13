@@ -12,7 +12,7 @@ And a well-formatted, modern and customizable CV it's one of the most powerful t
 
 ## Who is Luca Martinengo?
 Speaking of what i do for a living, you could see in the CV itself. 
-For the rest, I'm a programmer, not so skilled on HTML/CSS/JS but a very enthusiast of cloud technologies and self-deploying coding solutions as GitHub pages, and I would try to use it to do something good, like giving everyone a better chance to pass a job interview.
+Besides that, I'm a programmer, lightly skilled on HTML/CSS/JS but a very enthusiast of cloud technologies and self-deploying coding solutions as GitHub pages, and I would try to use it to do something good, like giving everyone a better chance to pass a job interview.
 
 ## Coding guidelines
 - It's all designed to keep it forkable, edited on GitHub Codespaces published on GitHub pages, so we should keep it that way.
